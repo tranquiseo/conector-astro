@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "css-select": "^7.0.0",
-    "domutils": "^4.0.2",
+    "domutils": "^4.1.1",
     "htmlparser2": "^12.0.0",
     "marked": "^16.4.2",
     "sanitize-html": "^2.18.2",
